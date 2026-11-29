@@ -1,8 +1,11 @@
 # SE Activity Tracking
 
-- [2026-11-16開始週（今週）](https://picketfence-labs.github.io/reports/se-activities/jp-se-weekly-20261116.html)
-- [2026-11-09開始週（先週）](https://picketfence-labs.github.io/reports/se-activities/jp-se-weekly-20261109.html)
+Kongの週次振り返り用の集計版です。固定URLで認証なしに閲覧できます。
 
-週ごとに `jp-se-weekly-YYYYMMDD.html`（対象週の月曜日）の固定URLを保持します。同じ週の更新はそのファイルを上書きし、v2等の改訂別HTMLは増やしません。次の週になっても過去の週のファイルを削除・上書きしません。
+| 対象週 | 活動集計期間 | 集計版 |
+| --- | --- | --- |
+| 2026-11-23 | 2026-11-16〜22 | [HTML](jp-se-weekly-20261123.html) |
+| 2026-11-16 | 2026-11-09〜15 | [HTML](jp-se-weekly-20261116.html) |
+| 2026-11-09 | 2026-11-02〜08 | [HTML](jp-se-weekly-20261109.html) |
 
-`jp-se-weekly.html`は現在週への互換用転送だけを置き、レポート本体は保持しません。週次公開時に現在週への転送先と上の一覧を更新します。確認済みHTMLを明示stageしてcommit/pushし、build・HTTP・生成物の全bytes一致・実ブラウザ表示を確認します。private入力・判断・再生成runは別途保持します。
+週別URLは対象週の月曜日で固定し、同週の改訂は同じURLへ反映します。[最新公開週への互換リンク](jp-se-weekly.html)は断片識別子を保持します。公開時は対象HTMLのSHA-256、Pages配信と実表示を照合します。
